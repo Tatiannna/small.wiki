@@ -1,4 +1,4 @@
-# Welcome to the Small wiki!
+Welcome to the Small wiki!
 
 ## Design Documents:
 
