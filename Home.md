@@ -1,5 +1,7 @@
 # Welcome to the Small wiki!
 
+[Small Live!](https://small-2kuv.onrender.com/)
+
 * [Feature List](https://github.com/Tatiannna/small/wiki/Feature-List)
 * [Schema](https://github.com/Tatiannna/small/wiki/Schema)
 * [Sample State](https://github.com/Tatiannna/small/wiki/Sample-State)
